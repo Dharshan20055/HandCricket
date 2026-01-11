@@ -1,24 +1,35 @@
-import logo from './logo.svg';
-import './App.css';
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import NamePage from "./components/NamePage";
+import TossPage from "./components/TossPage";
+import MainPage from "./components/MainPage";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<NamePage />} />
+        <Route
+          path="/toss"
+          element={
+            <TossPage
+              name1="Player1"
+              name2="Player2"
+            />
+          }
+        />
+        <Route
+          path="/main"
+          element={
+            <MainPage
+              name1="Player1"
+              name2="Player2"
+              winner="Player1"
+              choice="Batting"
+            />
+          }
+        />
+      </Routes>
+    </BrowserRouter>
   );
 }
 

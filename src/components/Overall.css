@@ -1,0 +1,15 @@
+.bg-cricket {
+  background-image: url("https://i.pinimg.com/originals/fb/29/3f/fb293f4148a0ff57921a022448bb3120.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  width: 100%;
+}
+
+.card-gradient {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.95), rgba(240, 248, 255, 0.9));
+}
+
+.modal-gradient .modal-content {
+  background: linear-gradient(145deg, #ffffff, #f0f8ff);
+}
